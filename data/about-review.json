@@ -82,7 +82,7 @@
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 6861 characters)"
+   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 6939 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -114,7 +114,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter, diff and sound design…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 73667 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 77117 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -123,6 +123,10 @@
   {
    "repo": "joakimeriksson/fm1-dock",
    "why": "sections added: new in 1.0.1, new in 1.0, new in 0.9 a test release, new add-ons…; longer (22556 → 40824 characters)"
+  },
+  {
+   "repo": "joakimeriksson/fm1-sid",
+   "why": "sections added: on an smk-37"
   },
   {
    "repo": "kidbee85-beep/mutable-dreams",
