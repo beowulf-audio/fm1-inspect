@@ -13,6 +13,10 @@
    "why": "sections added: what's new, chance mode a phrase made up as it plays, chain mode a kit's lanes setting each other off, if the fm-1 will not start unbricking; sections removed: if the fm-1 will not start"
   },
   {
+   "repo": "GRiMMBIENT/grimm",
+   "why": "sections added: gr!mm v3.0; sections removed: gr!mm v2.0; longer (8454 → 11516 characters)"
+  },
+  {
    "repo": "Guillel51/Quantum-GammaWave",
    "why": "sections added: highlights of v3.0.1; sections removed: highlights of v2.7.2"
   },
@@ -26,7 +30,7 @@
   },
   {
    "repo": "KHAVld/ARTIHIVE",
-   "why": "sections removed: ⚠️ photosensitivity notice, hardware testing notice, physical-device status, release files; shorter (5837 → 3540 characters)"
+   "why": "sections removed: ⚠️ photosensitivity notice, hardware testing notice, artihive, main features…; shorter (5837 → 2453 characters)"
   },
   {
    "repo": "LIkst4/skiff-atlatl",
@@ -50,7 +54,7 @@
   },
   {
    "repo": "PolarPatch/Arctic-scream-FM-1",
-   "why": "longer (15279 → 24263 characters)"
+   "why": "longer (15279 → 25541 characters)"
   },
   {
    "repo": "Quixotic7/FIZZ",
@@ -114,7 +118,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 77117 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 78569 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
