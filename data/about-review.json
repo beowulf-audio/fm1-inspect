@@ -114,11 +114,11 @@
   },
   {
    "repo": "evanyerburgh/niagara-drift",
-   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 9809 characters)"
+   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 10809 characters)"
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 78569 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 81792 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -157,8 +157,12 @@
    "why": "sections added: piterfly 1.2.9 for m-vave fm-1, tracks and controls, effects, saved songs…; sections removed: piterfly 1.0.1 for m-vave fm-1, base sloop documentation, contents, what's new in 2.8…; shorter (64887 → 7318 characters)"
   },
   {
+   "repo": "profikid/fm1-break-choppah",
+   "why": "sections added: fills"
+  },
+  {
    "repo": "stephencummins/fm1-aisling",
-   "why": "sections added: what's new in 1.6.1, what's new in 1.6, what's new in 1.5, what's new in 1.4.1…"
+   "why": "sections added: what's new in 1.8, what's new in 1.7, what's new in 1.6.1, what's new in 1.6…; longer (21480 → 29511 characters)"
   },
   {
    "repo": "superposition/91",
@@ -166,7 +170,7 @@
   },
   {
    "repo": "w0ts/optimist",
-   "why": "sections added: optimist; sections removed: what is in it, the flavours, builder, installer, editor w0ts.github.io/optimisthttps://w0ts.github.io/optimist/, your first install…; shorter (10561 → 5419 characters)"
+   "why": "sections added: optimist; sections removed: what is in it, the flavours, builder, installer, editor w0ts.github.io/optimisthttps://w0ts.github.io/optimist/, your first install…; shorter (10561 → 6004 characters)"
   },
   {
    "repo": "zvenson/obervave",
