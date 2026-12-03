@@ -82,7 +82,7 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 17665 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 17826 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
@@ -118,7 +118,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 81792 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 82029 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
