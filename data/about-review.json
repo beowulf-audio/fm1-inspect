@@ -13,6 +13,10 @@
    "why": "sections added: what's new, chance mode a phrase made up as it plays, chain mode a kit's lanes setting each other off, if the fm-1 will not start unbricking; sections removed: if the fm-1 will not start"
   },
   {
+   "repo": "FBNFRTG/drift-fm1",
+   "why": "sections added: patterns and backup; sections removed: 0.9 — sequence variations and reorganised effects"
+  },
+  {
    "repo": "GRiMMBIENT/grimm",
    "why": "sections added: gr!mm v3.0; sections removed: gr!mm v2.0; longer (8454 → 11516 characters)"
   },
@@ -118,7 +122,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 82029 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 83777 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
