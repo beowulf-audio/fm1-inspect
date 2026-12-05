@@ -50,11 +50,11 @@
   },
   {
    "repo": "MarcGoudy/guru-600",
-   "why": "sections removed: guru-600; longer (25247 → 33859 characters)"
+   "why": "sections removed: guru-600; longer (25247 → 34369 characters)"
   },
   {
    "repo": "PatttF/fm-106",
-   "why": "sections added: button & encoder functions, web tools & patch librarian, installation & setup, method 1: web browser 1-click installer recommended…; sections removed: quick button shortcuts, web simulator & patch librarian, building & installation, prerequisites…; longer (9598 → 13880 characters)"
+   "why": "sections added: button & encoder functions, web tools & patch librarian, installation & setup, method 1: web browser 1-click installer recommended…; sections removed: quick button shortcuts, web simulator & patch librarian, building & installation, prerequisites…; longer (9598 → 13879 characters)"
   },
   {
    "repo": "PolarPatch/Arctic-scream-FM-1",
@@ -63,6 +63,10 @@
   {
    "repo": "Quixotic7/FIZZ",
    "why": "sections added: get it, read; longer (2900 → 4445 characters)"
+  },
+  {
+   "repo": "Quixotic7/RemoteFM1",
+   "why": "sections added: tips"
   },
   {
    "repo": "Rastapopolix/tessera",
@@ -122,7 +126,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 83777 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 85122 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -147,6 +151,10 @@
   {
    "repo": "maxravedj/fm1-audio-router",
    "why": "sections added: midi controller; longer (4112 → 5523 characters)"
+  },
+  {
+   "repo": "mongio/grana-fm1",
+   "why": "sections added: the external source sorgente; longer (7438 → 10876 characters)"
   },
   {
    "repo": "oscillr/DUELL",
