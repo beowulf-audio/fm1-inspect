@@ -50,7 +50,7 @@
   },
   {
    "repo": "MarcGoudy/guru-600",
-   "why": "sections removed: guru-600; longer (25247 → 34369 characters)"
+   "why": "sections removed: guru-600; longer (25247 → 37181 characters)"
   },
   {
    "repo": "PatttF/fm-106",
@@ -58,7 +58,7 @@
   },
   {
    "repo": "PolarPatch/Arctic-scream-FM-1",
-   "why": "longer (15279 → 25541 characters)"
+   "why": "sections added: your first minute, four knobs on home, go deeper when you want to; longer (15279 → 30389 characters)"
   },
   {
    "repo": "Quixotic7/FIZZ",
@@ -126,7 +126,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 85122 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 85287 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -167,10 +167,6 @@
   {
    "repo": "piotrwozniak/piterfly",
    "why": "sections added: piterfly 1.2.9 for m-vave fm-1, tracks and controls, effects, saved songs…; sections removed: piterfly 1.0.1 for m-vave fm-1, base sloop documentation, contents, what's new in 2.8…; shorter (64887 → 7318 characters)"
-  },
-  {
-   "repo": "profikid/fm1-break-choppah",
-   "why": "sections added: fills"
   },
   {
    "repo": "stephencummins/fm1-aisling",
