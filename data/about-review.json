@@ -14,7 +14,7 @@
   },
   {
    "repo": "FBNFRTG/drift-fm1",
-   "why": "sections added: patterns and backup; sections removed: 0.9 — sequence variations and reorganised effects"
+   "why": "sections added: patterns and backup, drift 1.1.1; sections removed: 0.9 — sequence variations and reorganised effects"
   },
   {
    "repo": "GRiMMBIENT/grimm",
@@ -50,7 +50,7 @@
   },
   {
    "repo": "MarcGoudy/guru-600",
-   "why": "sections removed: guru-600; longer (25247 → 37181 characters)"
+   "why": "sections added: new in 1.7: wireless, what is it for?, highlights, every page comes alive…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 11049 characters)"
   },
   {
    "repo": "PatttF/fm-106",
@@ -106,7 +106,7 @@
   },
   {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 24561 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 26029 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -126,7 +126,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, compressor and limiter…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 85944 characters)"
+   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, just intonation on several fm-1s in one key…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 89789 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -134,7 +134,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1, new in 1.0.1, new in 1.0, new in 0.9 a test release…; longer (22556 → 42390 characters)"
+   "why": "sections added: new in 1.1, new in 1.0.1, new in 1.0, new in 0.9 a test release…; longer (22556 → 42551 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -157,6 +157,10 @@
    "why": "sections added: the external source sorgente; longer (7438 → 10876 characters)"
   },
   {
+   "repo": "mongio/virgo-fm1",
+   "why": "sections added: new in 0.7 / 0.7.1"
+  },
+  {
    "repo": "oscillr/DUELL",
    "why": "sections added: duell on the smk-37, macros, perform, patches, multis and patterns…; sections removed: factory content, what is not in 1.2"
   },
@@ -169,8 +173,12 @@
    "why": "sections added: piterfly 1.2.9 for m-vave fm-1, tracks and controls, effects, saved songs…; sections removed: piterfly 1.0.1 for m-vave fm-1, base sloop documentation, contents, what's new in 2.8…; shorter (64887 → 7318 characters)"
   },
   {
+   "repo": "profikid/fm1-break-choppah",
+   "why": "sections added: choppah: a live breakbeat instrument for the m-vave fm-1; sections removed: choppah: an amen chopper for the m-vave fm-1"
+  },
+  {
    "repo": "stephencummins/fm1-aisling",
-   "why": "sections added: what's new in 1.8, what's new in 1.7, what's new in 1.6.1, what's new in 1.6…; longer (21480 → 29511 characters)"
+   "why": "sections added: what's new in 1.8.2, what's new in 1.8, what's new in 1.7, what's new in 1.6.1…; longer (21480 → 31024 characters)"
   },
   {
    "repo": "superposition/91",
