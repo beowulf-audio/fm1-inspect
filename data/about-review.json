@@ -53,6 +53,10 @@
    "why": "sections added: new in 1.7: wireless, what is it for?, highlights, every page comes alive…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 11049 characters)"
   },
   {
+   "repo": "Nacsez/FMER",
+   "why": "sections added: new in 737"
+  },
+  {
    "repo": "PatttF/fm-106",
    "why": "sections added: button & encoder functions, web tools & patch librarian, installation & setup, method 1: web browser 1-click installer recommended…; sections removed: quick button shortcuts, web simulator & patch librarian, building & installation, prerequisites…; longer (9598 → 13879 characters)"
   },
@@ -90,11 +94,11 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 17826 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 19632 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 7606 characters)"
+   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 7320 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -126,7 +130,7 @@
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sequencer, clock divider, s&h, quantizer, pulse, euclid, just intonation on several fm-1s in one key…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 89789 characters)"
+   "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 91003 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -134,7 +138,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1, new in 1.0.1, new in 1.0, new in 0.9 a test release…; longer (22556 → 42551 characters)"
+   "why": "sections added: new in 1.1.1, new in 1.1, new in 1.0.1, new in 1.0…; longer (22556 → 43935 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
