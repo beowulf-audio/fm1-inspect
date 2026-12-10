@@ -34,7 +34,7 @@
   },
   {
    "repo": "KHAVld/ARTIHIVE",
-   "why": "sections removed: ⚠️ photosensitivity notice, hardware testing notice, artihive, main features…; shorter (5837 → 2453 characters)"
+   "why": "sections removed: ⚠️ photosensitivity notice, hardware testing notice, artihive, main features…; shorter (5837 → 2502 characters)"
   },
   {
    "repo": "LIkst4/skiff-atlatl",
@@ -50,7 +50,7 @@
   },
   {
    "repo": "MarcGoudy/guru-600",
-   "why": "sections added: new in 1.7: wireless, what is it for?, highlights, every page comes alive…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 11049 characters)"
+   "why": "sections added: new in 1.8, since 1.7: wireless, what is it for?, highlights…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 12788 characters)"
   },
   {
    "repo": "Nacsez/FMER",
@@ -98,7 +98,7 @@
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 7320 characters)"
+   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 7811 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -126,11 +126,11 @@
   },
   {
    "repo": "evanyerburgh/niagara-drift",
-   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 10809 characters)"
+   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 10887 characters)"
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 91003 characters)"
+   "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 96231 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -138,7 +138,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1.1, new in 1.1, new in 1.0.1, new in 1.0…; longer (22556 → 43935 characters)"
+   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44334 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -146,7 +146,7 @@
   },
   {
    "repo": "kidbee85-beep/mutable-dreams",
-   "why": "sections added: mutable dreams 2.4, new in 2.4, retained from 2.3, back up before updating…; sections removed: mutable dreams 2.0 for the m-vave fm-1, installation and recovery; longer (2200 → 5149 characters)"
+   "why": "sections added: mutable dreams 2.5, new in 2.5, update and compatibility, guides, feedback and credits; sections removed: mutable dreams 2.0 for the m-vave fm-1, installation and recovery; longer (2200 → 4406 characters)"
   },
   {
    "repo": "leonardoMirabal/frodhes",
@@ -158,7 +158,7 @@
   },
   {
    "repo": "mongio/grana-fm1",
-   "why": "sections added: the external source sorgente; longer (7438 → 10876 characters)"
+   "why": "sections added: the sequencer, m-vave smk-25 keyboard over bluetooth 1.9.5, the external source sorgente; longer (7438 → 12287 characters)"
   },
   {
    "repo": "mongio/virgo-fm1",
