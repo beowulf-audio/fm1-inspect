@@ -94,11 +94,11 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 19632 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 20341 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, six engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 7811 characters)"
+   "why": "sections added: start with play, shape in build, seven engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8196 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -126,11 +126,11 @@
   },
   {
    "repo": "evanyerburgh/niagara-drift",
-   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 10965 characters)"
+   "why": "sections added: manual; sections removed: playing it, start here, the presets, white keys: scenes…; shorter (60668 → 11039 characters)"
   },
   {
    "repo": "glvno/matryoshka",
-   "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 97022 characters)"
+   "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 97556 characters)"
   },
   {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
@@ -138,7 +138,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44334 characters)"
+   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44479 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -150,7 +150,7 @@
   },
   {
    "repo": "leonardoMirabal/frodhes",
-   "why": "sections added: where to find frodhes, on the akai mpc"
+   "why": "sections added: where to find frodhes, on the akai mpc; longer (10687 → 14332 characters)"
   },
   {
    "repo": "maxravedj/fm1-audio-router",
