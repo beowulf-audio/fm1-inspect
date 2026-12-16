@@ -50,7 +50,7 @@
   },
   {
    "repo": "MarcGoudy/guru-600",
-   "why": "sections added: new in 1.8, since 1.7: wireless, what is it for?, highlights…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 12788 characters)"
+   "why": "sections added: new in 1.9, since 1.8, since 1.7: wireless, what is it for?…; sections removed: guru-600, english, what it adds, install…; shorter (25247 → 13934 characters)"
   },
   {
    "repo": "Nacsez/FMER",
@@ -74,7 +74,7 @@
   },
   {
    "repo": "Rastapopolix/tessera",
-   "why": "sections added: tessera midi: public beta, new in 3.7, new in 3.6, new in 3.5…; longer (13789 → 18340 characters)"
+   "why": "sections added: tessera midi, new in 3.7, new in 3.6, new in 3.5…; longer (13789 → 19302 characters)"
   },
   {
    "repo": "SikkenWorks/B1-Drawbar-Organ",
@@ -138,7 +138,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44479 characters)"
+   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44899 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -178,11 +178,11 @@
   },
   {
    "repo": "profikid/fm1-break-choppah",
-   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 4685 characters)"
+   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 4778 characters)"
   },
   {
    "repo": "stephencummins/fm1-aisling",
-   "why": "sections added: what's new in 1.9.1, what's new in 1.9, what's new in 1.8.2, what's new in 1.8…; longer (21480 → 33967 characters)"
+   "why": "sections added: what's new in 1.9.1, what's new in 1.9, what's new in 1.8.2, what's new in 1.8…; longer (21480 → 34039 characters)"
   },
   {
    "repo": "superposition/91",
