@@ -94,7 +94,7 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 22065 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 22455 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
@@ -178,7 +178,7 @@
   },
   {
    "repo": "profikid/fm1-break-choppah",
-   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 4778 characters)"
+   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 4832 characters)"
   },
   {
    "repo": "stephencummins/fm1-aisling",
