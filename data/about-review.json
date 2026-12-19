@@ -9,6 +9,10 @@
    "why": "longer (1673 → 3406 characters)"
   },
   {
+   "repo": "Co-oscillator/Loom-FM-1",
+   "why": "sections added: new in 1.8.9.1, new in 1.8.9, new in 1.8.8"
+  },
+  {
    "repo": "De-Pattern/Ravel_FM1",
    "why": "sections added: what's new, chance mode a phrase made up as it plays, chain mode a kit's lanes setting each other off, if the fm-1 will not start unbricking; sections removed: if the fm-1 will not start"
   },
@@ -94,11 +98,11 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 24007 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 24155 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, seven engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8196 characters)"
+   "why": "sections added: start with play, shape in build, seven engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8221 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -110,7 +114,7 @@
   },
   {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27785 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27719 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -182,7 +186,7 @@
   },
   {
    "repo": "stephencummins/fm1-aisling",
-   "why": "sections added: what's new in 1.9.1, what's new in 1.9, what's new in 1.8.2, what's new in 1.8…; longer (21480 → 34039 characters)"
+   "why": "sections added: what's new in 1.10, what's new in 1.9.1, what's new in 1.9, what's new in 1.8.2…; longer (21480 → 34765 characters)"
   },
   {
    "repo": "superposition/91",
