@@ -10,7 +10,7 @@
   },
   {
    "repo": "Co-oscillator/Loom-FM-1",
-   "why": "sections added: new in 1.8.9.1, new in 1.8.9, new in 1.8.8"
+   "why": "sections added: audio output and mixers 3.5 mm trs, new in 1.8.9.1, new in 1.8.9, new in 1.8.8"
   },
   {
    "repo": "De-Pattern/Ravel_FM1",
@@ -102,7 +102,7 @@
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: start with play, shape in build, seven engines, a new data generation, install, build and verify…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8221 characters)"
+   "why": "sections added: 👉 bonszaimusic.github.io/caravelhttps://bonszaimusic.github.io/caravel/, install, start with play, shape in build, seven engines…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8105 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
@@ -114,7 +114,7 @@
   },
   {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27719 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27807 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -137,6 +137,10 @@
    "why": "sections added: fx drawers, velocity, sync to ableton live over bluetooth mac, sequencer, clock divider, s&h, quantizer, pulse, euclid…; sections removed: sequencer, clock divider, s&h, quantizer, pulse, compressor, diff and a/b; longer (54719 → 97917 characters)"
   },
   {
+   "repo": "hugelton/Felucca",
+   "why": "longer (2696 → 3802 characters)"
+  },
+  {
    "repo": "jasonpersinger/ghoulbox-fm1-dungeon-synth",
    "why": "sections added: 2.4.1"
   },
@@ -154,7 +158,7 @@
   },
   {
    "repo": "leonardoMirabal/frodhes",
-   "why": "sections added: where to find frodhes, on the akai mpc; longer (10687 → 14443 characters)"
+   "why": "sections added: where to find frodhes, on the akai mpc, on iphone and ipad; longer (10687 → 16027 characters)"
   },
   {
    "repo": "maxravedj/fm1-audio-router",
@@ -162,7 +166,7 @@
   },
   {
    "repo": "mongio/grana-fm1",
-   "why": "sections added: the screen 2.0, the sequencer, m-vave smk-25 keyboard over bluetooth 1.9.5, the external source sorgente; longer (7438 → 13260 characters)"
+   "why": "sections added: the screen 2.0, the sequencer, m-vave smk-25 keyboard over bluetooth 1.9.5, the external source sorgente; longer (7438 → 13532 characters)"
   },
   {
    "repo": "mongio/virgo-fm1",
