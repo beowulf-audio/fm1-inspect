@@ -98,11 +98,11 @@
   },
   {
    "repo": "bk40-home/M-vance",
-   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 24155 characters)"
+   "why": "sections added: jt-80x0, bluetooth midi, midi channels and ports, velocity, pressure and the jp's velocity and control; sections removed: m-vance; longer (11876 → 24728 characters)"
   },
   {
    "repo": "bonszaimusic/caravel",
-   "why": "sections added: 👉 bonszaimusic.github.io/caravelhttps://bonszaimusic.github.io/caravel/, install, start with play, shape in build, seven engines…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8105 characters)"
+   "why": "sections added: 👉 bonszaimusic.github.io/caravelhttps://bonszaimusic.github.io/caravel/, install, start with play, shape in build, seven engines…; sections removed: watch and listen, tutorials, caravel 0.12.0 — harmony, caravel 0.11.0 — ensemble in stereo…; shorter (28491 → 8187 characters)"
   },
   {
    "repo": "copych/FM1-Ear-Trainer",
