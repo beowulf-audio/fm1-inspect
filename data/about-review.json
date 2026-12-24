@@ -10,7 +10,7 @@
   },
   {
    "repo": "Co-oscillator/Loom-FM-1",
-   "why": "sections added: audio output and mixers 3.5 mm trs, new in 1.8.9.1, new in 1.8.9, new in 1.8.8"
+   "why": "sections added: audio output and mixers 3.5 mm trs, new in 1.8.9.2, new in 1.8.9.1, new in 1.8.9…"
   },
   {
    "repo": "De-Pattern/Ravel_FM1",
@@ -113,8 +113,12 @@
    "why": "sections added: what's new in 1.0; sections removed: what's new in 0.17.0"
   },
   {
+   "repo": "dsablic/sidou",
+   "why": "longer (18571 → 24883 characters)"
+  },
+  {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27807 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27272 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -174,7 +178,7 @@
   },
   {
    "repo": "oscillr/DUELL",
-   "why": "sections added: duell on the smk-37, macros, perform, patches, multis and patterns…; sections removed: factory content, what is not in 1.2"
+   "why": "sections added: duell on the smk-37, macros, perform, modulation, note by note…; sections removed: factory content, what is not in 1.2; longer (14472 → 19713 characters)"
   },
   {
    "repo": "pbarilla/smileyface",
@@ -190,7 +194,7 @@
   },
   {
    "repo": "stephencummins/fm1-aisling",
-   "why": "sections added: what's new in 1.11.1, what's new in 1.11, what's new in 1.10, what's new in 1.9.1…; longer (21480 → 38364 characters)"
+   "why": "sections added: what's new in 1.12, what's new in 1.11.1, what's new in 1.11, what's new in 1.10…; longer (21480 → 39808 characters)"
   },
   {
    "repo": "superposition/91",
