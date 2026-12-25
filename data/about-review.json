@@ -17,6 +17,10 @@
    "why": "sections added: what's new, chance mode a phrase made up as it plays, chain mode a kit's lanes setting each other off, if the fm-1 will not start unbricking; sections removed: if the fm-1 will not start"
   },
   {
+   "repo": "Erbubar23/bubba-machine",
+   "why": "sections added: qué haces con ella, las diez máquinas, instalar; sections removed: el objetivo: una máquina hi-fi, qué es, pruébalo"
+  },
+  {
    "repo": "FBNFRTG/drift-fm1",
    "why": "sections added: patterns and backup, drift 1.1.1; sections removed: 0.9 — sequence variations and reorganised effects"
   },
@@ -114,11 +118,11 @@
   },
   {
    "repo": "dsablic/sidou",
-   "why": "longer (18571 → 24883 characters)"
+   "why": "longer (18571 → 25215 characters)"
   },
   {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27272 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27329 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -150,7 +154,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 44899 characters)"
+   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 47715 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -178,7 +182,7 @@
   },
   {
    "repo": "oscillr/DUELL",
-   "why": "sections added: duell on the smk-37, macros, perform, modulation, note by note…; sections removed: factory content, what is not in 1.2; longer (14472 → 19713 characters)"
+   "why": "sections added: duell on the smk-37, macros, perform, modulation, note by note…; sections removed: factory content, what is not in 1.2; longer (14472 → 19720 characters)"
   },
   {
    "repo": "pbarilla/smileyface",
@@ -190,7 +194,7 @@
   },
   {
    "repo": "profikid/fm1-break-choppah",
-   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 5299 characters)"
+   "why": "sections added: choppah — the breakbeat instrument for the m-vave fm-1, choppah 2.0 and beyond, start here, development…; sections removed: choppah: an amen chopper for the m-vave fm-1, where to find choppah, panel, breaks…; shorter (13201 → 5342 characters)"
   },
   {
    "repo": "stephencummins/fm1-aisling",

@@ -1,83 +1,103 @@
 {
  "review": [
   {
-   "repo": "arrastao/baile-fm1",
-   "tag": "v0.8.0",
-   "asset": "BAILE-0.8-FM1.fwsc",
-   "sha": "813390703a715913188b486d157d0f81b2d697b12559ac29c25eace5dae9b763",
-   "hash": "1452d35a0dea01c5",
-   "previewing": "v0.7.0",
+   "repo": "doohinkus/kris-jangle",
+   "tag": "v0.18",
+   "asset": "kris-jangle-0.18.fwsc",
+   "sha": "aa2b0df2f159decfbe1416b491e8349611fa5592c0e4760a1e3aaea7c004b56f",
+   "hash": "8c4d8033c0d9bf33",
+   "previewing": "v0.9",
    "source": "tailored",
-   "why": "sound 76% → 6% of the time, sounds started 38 → 2",
+   "why": "screens 35 → 14",
    "now": {
-    "looks": 5,
-    "soundShare": 0.06,
-    "onsets": 2
+    "looks": 14,
+    "soundShare": 0.67,
+    "onsets": 4
    },
    "before": {
-    "looks": 7,
-    "soundShare": 0.76,
-    "onsets": 38
+    "looks": 35,
+    "soundShare": 0.46,
+    "onsets": 3
    }
   },
   {
-   "repo": "FicusFicusov/CoralFlower",
-   "tag": "v8.1",
-   "asset": "coralflower-8.1.fwsc",
-   "sha": "d0cf0fbe9e24f441f55ba29fdeb1cc9e33f1ca399816b94e9a00e1d919b10cec",
-   "hash": "785de7730cb3c2e1",
-   "previewing": "v8.0.2",
+   "repo": "glvno/matryoshka",
+   "tag": "v1.45.0",
+   "asset": "matryoshka-1.45.0.fwsc",
+   "sha": "e843d34cafddebd9e06dfd220a874df155629b78cbb87307cab07c40ea2e3699",
+   "hash": "dbcc1b1851dfc92a",
+   "previewing": "v1.44.0",
    "source": "tailored",
-   "why": "screens 24 → 9, sound 74% → 43% of the time",
+   "why": "sounds started 9 → 3",
    "now": {
-    "looks": 9,
-    "soundShare": 0.43,
+    "looks": 5,
+    "soundShare": 0.45,
     "onsets": 3
    },
    "before": {
-    "looks": 24,
-    "soundShare": 0.74,
+    "looks": 9,
+    "soundShare": 0.33,
+    "onsets": 9
+   }
+  },
+  {
+   "repo": "MarcGoudy/guru-600",
+   "tag": "v1.9.0",
+   "asset": "guru-600-1.9.0.fwsc",
+   "sha": "0d002b618d0fc19c88e2d3e121ed1b1171907d49b1b3c0a49c6c0583dcbac217",
+   "hash": "e003fa4aeccb8954",
+   "previewing": "v1.6.0",
+   "source": "tailored",
+   "why": "screens 62 → 4, sound 71% → 42% of the time",
+   "now": {
+    "looks": 4,
+    "soundShare": 0.42,
     "onsets": 7
+   },
+   "before": {
+    "looks": 62,
+    "soundShare": 0.71,
+    "onsets": 12
    }
   },
   {
-   "repo": "leonardoMirabal/frodhes",
-   "tag": "v1.0.0",
-   "asset": "frodhes-1.0.0-c1.fwsc",
-   "sha": "3e8974912527490992ae8c434f77a1b19e5e0175054fb0ea85e3f811b366a6f3",
-   "hash": "90f6d2eb654577b6",
-   "previewing": "v0.9.19",
+   "repo": "PatttF/fm-106",
+   "tag": "1.02",
+   "asset": "fm106.fwsc",
+   "sha": "f3a1229b4176de901191a6ce1da2985daa7de925bedda78bae20325e47190034",
+   "hash": "6f2a92dcf9f1a7a1",
+   "previewing": "1.0",
    "source": "tailored",
-   "why": "screens 11 → 5",
+   "why": "sounds started 18 → 3",
    "now": {
-    "looks": 5,
-    "soundShare": 0.39,
-    "onsets": 5
+    "looks": 9,
+    "soundShare": 0.37,
+    "onsets": 3
    },
    "before": {
-    "looks": 11,
-    "soundShare": 0.4,
-    "onsets": 5
+    "looks": 8,
+    "soundShare": 0.45,
+    "onsets": 18
    }
   },
   {
-   "repo": "PolarPatch/Arctic-scream-FM-1",
-   "tag": "v2.2.1",
-   "asset": "arctic-scream-2.2.1.fwsc",
-   "sha": "4a58d56c6aac1c374110ddf4bf926a548b89afc2017987d442c1a2386a3dcf18",
-   "hash": "3ae1a14a41356f3b",
-   "previewing": "v2.0",
+   "repo": "Quixotic7/FIZZ",
+   "tag": "v0.13.0",
+   "asset": "fizz-usb-0.13.0.fwsc",
+   "sha": "11148699c6989e2af4e1537c7d744c9305022a299175036b198aecb2ec95a9c6",
+   "hash": "444e0388d3fc0bd6",
+   "previewing": "v0.12.0-beta.19",
    "source": "tailored",
-   "why": "sound 88% → 0% of the time, sounds started 14 → 0",
+   "why": "sounds started 20 → 1",
    "now": {
-    "looks": 24,
-    "soundShare": 0,
-    "onsets": 0
+    "looks": 14,
+    "soundShare": 0.18,
+    "onsets": 1
    },
    "before": {
-    "looks": 30,
-    "soundShare": 0.88,
-    "onsets": 14
+    "looks": 17,
+    "soundShare": 0.35,
+    "onsets": 20
    }
   }
  ]
