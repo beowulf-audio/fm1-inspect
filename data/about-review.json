@@ -118,11 +118,11 @@
   },
   {
    "repo": "dsablic/sidou",
-   "why": "longer (18571 → 25215 characters)"
+   "why": "longer (18571 → 25223 characters)"
   },
   {
    "repo": "echoe/argo_fm1",
-   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 27329 characters)"
+   "why": "sections added: table of contents, changes from felucca, sequences within tracks, chord improvements and modes…; sections removed: the differences between this and felucca, 8 sequences, one sequence chain option., chord improvements, five new synth engines; one unique to this firmware, four from other firmwares…; longer (15030 → 28223 characters)"
   },
   {
    "repo": "ejtb76/amenity",
@@ -154,7 +154,7 @@
   },
   {
    "repo": "joakimeriksson/fm1-dock",
-   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 47715 characters)"
+   "why": "sections added: new in 1.1.2, new in 1.1.1, new in 1.1, new in 1.0.1…; longer (22556 → 49456 characters)"
   },
   {
    "repo": "joakimeriksson/fm1-sid",
@@ -182,7 +182,7 @@
   },
   {
    "repo": "oscillr/DUELL",
-   "why": "sections added: duell on the smk-37, macros, perform, modulation, note by note…; sections removed: factory content, what is not in 1.2; longer (14472 → 19720 characters)"
+   "why": "sections added: start in three steps, duellganger, a patch bank for duell; sections removed: install and update, two parts, three modes, morph, ten engines…; shorter (14472 → 4750 characters)"
   },
   {
    "repo": "pbarilla/smileyface",
